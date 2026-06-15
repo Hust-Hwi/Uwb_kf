@@ -1,0 +1,25 @@
+[0.010s] Invoking command in '/home/hwi/workspace/uwb/build/uwb': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hwi/workspace/uwb/build/uwb -- -j12 -l12
+[0.060s] [ 50%] [32mBuilding CXX object CMakeFiles/uwb_kf_node.dir/src/uwb_kf_node.cpp.o[0m
+[5.009s] [100%] [32m[1mLinking CXX executable uwb_kf_node[0m
+[5.098s] [100%] Built target uwb_kf_node
+[5.105s] Invoked command in '/home/hwi/workspace/uwb/build/uwb' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hwi/workspace/uwb/build/uwb -- -j12 -l12
+[5.114s] Invoking command in '/home/hwi/workspace/uwb/build/uwb': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hwi/workspace/uwb/build/uwb
+[5.121s] -- Install configuration: ""
+[5.121s] -- Installing: /home/hwi/workspace/uwb/install/uwb/lib/uwb/uwb_kf_node
+[5.122s] -- Set non-toolchain portion of runtime path of "/home/hwi/workspace/uwb/install/uwb/lib/uwb/uwb_kf_node" to ""
+[5.122s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/package_run_dependencies/uwb
+[5.122s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/parent_prefix_path/uwb
+[5.122s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/ament_prefix_path.sh
+[5.122s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/ament_prefix_path.dsv
+[5.122s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/path.sh
+[5.122s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/path.dsv
+[5.122s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.bash
+[5.123s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.sh
+[5.123s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.zsh
+[5.123s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.dsv
+[5.123s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/package.dsv
+[5.123s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/packages/uwb
+[5.123s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/cmake/uwbConfig.cmake
+[5.123s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/cmake/uwbConfig-version.cmake
+[5.123s] -- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/package.xml
+[5.124s] Invoked command in '/home/hwi/workspace/uwb/build/uwb' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hwi/workspace/uwb/build/uwb

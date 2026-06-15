@@ -1,0 +1,55 @@
+[0.012s] Invoking command in '/home/hwi/workspace/uwb/build/uwb': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hwi/workspace/uwb -DCMAKE_INSTALL_PREFIX=/home/hwi/workspace/uwb/install/uwb
+[0.113s] -- The C compiler identification is GNU 13.3.0
+[0.153s] -- The CXX compiler identification is GNU 13.3.0
+[0.170s] -- Detecting C compiler ABI info
+[0.250s] -- Detecting C compiler ABI info - done
+[0.255s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.256s] -- Detecting C compile features
+[0.256s] -- Detecting C compile features - done
+[0.264s] -- Detecting CXX compiler ABI info
+[0.338s] -- Detecting CXX compiler ABI info - done
+[0.344s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.344s] -- Detecting CXX compile features
+[0.344s] -- Detecting CXX compile features - done
+[0.347s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.458s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.545s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.573s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.582s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.594s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.607s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.666s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.668s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.732s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.747s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.767s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.822s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.921s] -- Configuring done (0.9s)
+[0.927s] -- Generating done (0.0s)
+[0.930s] -- Build files have been written to: /home/hwi/workspace/uwb/build/uwb
+[0.937s] Invoked command in '/home/hwi/workspace/uwb/build/uwb' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/hwi/workspace/uwb -DCMAKE_INSTALL_PREFIX=/home/hwi/workspace/uwb/install/uwb
+[0.938s] Invoking command in '/home/hwi/workspace/uwb/build/uwb': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hwi/workspace/uwb/build/uwb -- -j12 -l12
+[0.979s] [ 50%] [32mBuilding CXX object CMakeFiles/uwb_kf_node.dir/src/uwb_kf_node.cpp.o[0m
+[5.719s] [100%] [32m[1mLinking CXX executable uwb_kf_node[0m
+[5.823s] [100%] Built target uwb_kf_node
+[5.831s] Invoked command in '/home/hwi/workspace/uwb/build/uwb' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/hwi/workspace/uwb/build/uwb -- -j12 -l12
+[5.838s] Invoking command in '/home/hwi/workspace/uwb/build/uwb': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hwi/workspace/uwb/build/uwb
+[5.844s] -- Install configuration: ""
+[5.844s] -- Installing: /home/hwi/workspace/uwb/install/uwb/lib/uwb/uwb_kf_node
+[5.844s] -- Set non-toolchain portion of runtime path of "/home/hwi/workspace/uwb/install/uwb/lib/uwb/uwb_kf_node" to ""
+[5.844s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/package_run_dependencies/uwb
+[5.844s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/parent_prefix_path/uwb
+[5.844s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/ament_prefix_path.sh
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/ament_prefix_path.dsv
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/path.sh
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/path.dsv
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.bash
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.sh
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.zsh
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.dsv
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/package.dsv
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/packages/uwb
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/cmake/uwbConfig.cmake
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/cmake/uwbConfig-version.cmake
+[5.845s] -- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/package.xml
+[5.846s] Invoked command in '/home/hwi/workspace/uwb/build/uwb' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/hwi/workspace/uwb/build/uwb
