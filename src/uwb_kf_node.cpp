@@ -31,7 +31,8 @@ public:
         H << 1, 0, 0, 0,
              0, 1, 0, 0; 
         //待调参R矩阵与Q矩阵,R目前是很粗略的估计
-        R = Matrix2d::Identity() * 50000.0; 
+        //这里的初始 R 矩阵设置为了较小的值，因为它很快会在主循环中被 update_R_matrix 动态覆盖
+        R = Matrix2d::Identity() * 500.0; 
         
         double q_pos = 1.0;    
         double q_vel = 10.0;   
@@ -61,7 +62,8 @@ public:
     //R22=(sigmar*sintheta)^2+(r*sigmatheta*costheta)^2
     //R12=(sigmar^2-r^2*sigamatheta^2)*sintheta*costheta
     //R21=R12
-    void update_R_matrix(double x, double y, double sigma_r = 5.0, double sigma_theta_deg = 3.0) {
+    //cale_factor 参数，默认值为 20.0，用于将物理计算的微小方差放大到卡尔曼滤波所需的工程信任量级
+    void update_R_matrix(double x, double y, double sigma_r = 5.0, double sigma_theta_deg = 3.0, double scale_factor = 1000.0) {
         double r = std::hypot(x, y);
         double theta = std::atan2(y, x);
         double sigma_theta = sigma_theta_deg * M_PI / 180.0;
@@ -74,6 +76,8 @@ public:
         R(1, 1) = r_var * std::pow(sin_th, 2) + theta_var_proj * std::pow(cos_th, 2);
         R(0, 1) = (r_var - theta_var_proj) * sin_th * cos_th;
         R(1, 0) = R(0, 1);
+
+        R *= scale_factor;
     }
 
     void predict() {
@@ -246,6 +250,10 @@ private:
                                     geometry_msgs::msg::PointStamped msg_gated = msg_raw;
                                     gated_pub_->publish(msg_gated);
                                     
+                                    // 【AI新增注释】：在此处调用 R 矩阵更新函数。根据当前的 raw_x 和 raw_y 动态调整观测协方差
+                                    // 传入 5.0 (5cm测距误差), 3.0 (3度测角误差), 以及 20.0 的缩放比例常数
+                                    kf.update_R_matrix(raw_x, raw_y, 5.0, 3.0, 20.0);
+
                                     Vector2d z(raw_x, raw_y);
                                     Vector4d state = kf.update(z);
                                     
