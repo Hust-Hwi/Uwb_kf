@@ -1,0 +1,62 @@
+rosbag2_bagfile_information:
+  compression_format: ''
+  compression_mode: ''
+  custom_data: null
+  duration:
+    nanoseconds: 61800362748
+  files:
+  - duration:
+      nanoseconds: 61800362748
+    message_count: 3109
+    path: ros2_around20_3.db3
+    starting_time:
+      nanoseconds_since_epoch: 1781667352300488639
+  message_count: 3109
+  relative_file_paths:
+  - ros2_around20_3.db3
+  ros_distro: rosbags
+  starting_time:
+    nanoseconds_since_epoch: 1781667352300488639
+  storage_identifier: sqlite3
+  topics_with_message_count:
+  - message_count: 295
+    topic_metadata:
+      name: /uwb/gated_pose
+      offered_qos_profiles: []
+      serialization_format: cdr
+      type: geometry_msgs/msg/PointStamped
+      type_description_hash: 
+        RIHS01_4c0296af86e01e562e9e0405d138a01537247580076c58ea38d7923ac1045897
+  - message_count: 2443
+    topic_metadata:
+      name: /uwb/raw_pose
+      offered_qos_profiles: []
+      serialization_format: cdr
+      type: geometry_msgs/msg/PointStamped
+      type_description_hash: 
+        RIHS01_4c0296af86e01e562e9e0405d138a01537247580076c58ea38d7923ac1045897
+  - message_count: 295
+    topic_metadata:
+      name: /uwb/filtered_pose
+      offered_qos_profiles: []
+      serialization_format: cdr
+      type: geometry_msgs/msg/PointStamped
+      type_description_hash: 
+        RIHS01_4c0296af86e01e562e9e0405d138a01537247580076c58ea38d7923ac1045897
+  - message_count: 38
+    topic_metadata:
+      name: /uwb/aggregated_pose
+      offered_qos_profiles: []
+      serialization_format: cdr
+      type: geometry_msgs/msg/PointStamped
+      type_description_hash: 
+        RIHS01_4c0296af86e01e562e9e0405d138a01537247580076c58ea38d7923ac1045897
+  - message_count: 38
+    topic_metadata:
+      name: /uwb/nav_goal
+      offered_qos_profiles: []
+      serialization_format: cdr
+      type: geometry_msgs/msg/PoseStamped
+      type_description_hash: 
+        RIHS01_10f3786d7d40fd2b54367835614bff85d4ad3b5dab62bf8bca0cc232d73b4cd8
+  version: 9

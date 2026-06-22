@@ -1,0 +1,136 @@
+[0.000000] (-) TimerEvent: {}
+[0.000286] (uwb) JobQueued: {'identifier': 'uwb', 'dependencies': OrderedDict()}
+[0.000533] (uwb) JobStarted: {'identifier': 'uwb'}
+[0.005847] (uwb) JobProgress: {'identifier': 'uwb', 'progress': 'cmake'}
+[0.006431] (uwb) JobProgress: {'identifier': 'uwb', 'progress': 'build'}
+[0.007114] (uwb) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hwi/workspace/uwb/build/uwb', '--', '-j12', '-l12'], 'cwd': '/home/hwi/workspace/uwb/build/uwb', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2565-4-hwi_TIME2205290', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_US:en', 'USER': 'hwi', 'LC_TIME': 'en_GB.UTF-8', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/hwi', 'OLDPWD': '/home/hwi/workspace', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'en_GB.UTF-8', 'MANAGERPID': '2244', 'SYSTEMD_EXEC_PID': '2565', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7899', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/hwi/workspace/uwb/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'hwi', 'JOURNAL_STREAM': '9:18734', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'hwi', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/hwi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hwi/.local/bin:/home/hwi/.local/bin', 'SESSION_MANAGER': 'local/hwi:@/tmp/.ICE-unix/2522,unix/hwi:/tmp/.ICE-unix/2522', 'INVOCATION_ID': '2f36242b8a5c45389253acb8d18040b8', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'en_GB.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'en_GB.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/hwi/workspace/uwb/install/uwb:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_GB.UTF-8', 'TERMINATOR_UUID': 'urn:uuid:39f25045-e3c5-4163-bd00-352e0207168c', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_GB.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'en_GB.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/hwi/workspace/uwb/build/uwb', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_GB.UTF-8', 'LC_PAPER': 'en_GB.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/hwi/workspace/uwb/install/uwb:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.060925] (uwb) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/uwb_kf_node.dir/src/uwb_kf_node.cpp.o\x1b[0m\n'}
+[0.099835] (-) TimerEvent: {}
+[0.200355] (-) TimerEvent: {}
+[0.302049] (-) TimerEvent: {}
+[0.403098] (-) TimerEvent: {}
+[0.504104] (-) TimerEvent: {}
+[0.604546] (-) TimerEvent: {}
+[0.704937] (-) TimerEvent: {}
+[0.805218] (-) TimerEvent: {}
+[0.905474] (-) TimerEvent: {}
+[1.005747] (-) TimerEvent: {}
+[1.106033] (-) TimerEvent: {}
+[1.206316] (-) TimerEvent: {}
+[1.306541] (-) TimerEvent: {}
+[1.406894] (-) TimerEvent: {}
+[1.507359] (-) TimerEvent: {}
+[1.608329] (-) TimerEvent: {}
+[1.709427] (-) TimerEvent: {}
+[1.810690] (-) TimerEvent: {}
+[1.911274] (-) TimerEvent: {}
+[2.012578] (-) TimerEvent: {}
+[2.113074] (-) TimerEvent: {}
+[2.213426] (-) TimerEvent: {}
+[2.313662] (-) TimerEvent: {}
+[2.413930] (-) TimerEvent: {}
+[2.514206] (-) TimerEvent: {}
+[2.614547] (-) TimerEvent: {}
+[2.714767] (-) TimerEvent: {}
+[2.815027] (-) TimerEvent: {}
+[2.915289] (-) TimerEvent: {}
+[3.015849] (-) TimerEvent: {}
+[3.118166] (-) TimerEvent: {}
+[3.219531] (-) TimerEvent: {}
+[3.320135] (-) TimerEvent: {}
+[3.420453] (-) TimerEvent: {}
+[3.520791] (-) TimerEvent: {}
+[3.621354] (-) TimerEvent: {}
+[3.721852] (-) TimerEvent: {}
+[3.822122] (-) TimerEvent: {}
+[3.922387] (-) TimerEvent: {}
+[4.022664] (-) TimerEvent: {}
+[4.123036] (-) TimerEvent: {}
+[4.223730] (-) TimerEvent: {}
+[4.324925] (-) TimerEvent: {}
+[4.426060] (-) TimerEvent: {}
+[4.527001] (-) TimerEvent: {}
+[4.627289] (-) TimerEvent: {}
+[4.727657] (-) TimerEvent: {}
+[4.828612] (-) TimerEvent: {}
+[4.929742] (-) TimerEvent: {}
+[5.030666] (-) TimerEvent: {}
+[5.130931] (-) TimerEvent: {}
+[5.231254] (-) TimerEvent: {}
+[5.331530] (-) TimerEvent: {}
+[5.431780] (-) TimerEvent: {}
+[5.532028] (-) TimerEvent: {}
+[5.632283] (-) TimerEvent: {}
+[5.732612] (-) TimerEvent: {}
+[5.832900] (-) TimerEvent: {}
+[5.933197] (-) TimerEvent: {}
+[6.033589] (-) TimerEvent: {}
+[6.133926] (-) TimerEvent: {}
+[6.234249] (-) TimerEvent: {}
+[6.334552] (-) TimerEvent: {}
+[6.434904] (-) TimerEvent: {}
+[6.535290] (-) TimerEvent: {}
+[6.635662] (-) TimerEvent: {}
+[6.735917] (-) TimerEvent: {}
+[6.836214] (-) TimerEvent: {}
+[6.936514] (-) TimerEvent: {}
+[7.036797] (-) TimerEvent: {}
+[7.137096] (-) TimerEvent: {}
+[7.237375] (-) TimerEvent: {}
+[7.337762] (-) TimerEvent: {}
+[7.438058] (-) TimerEvent: {}
+[7.538499] (-) TimerEvent: {}
+[7.639328] (-) TimerEvent: {}
+[7.740801] (-) TimerEvent: {}
+[7.842061] (-) TimerEvent: {}
+[7.942533] (-) TimerEvent: {}
+[8.043416] (-) TimerEvent: {}
+[8.144206] (-) TimerEvent: {}
+[8.245035] (-) TimerEvent: {}
+[8.345507] (-) TimerEvent: {}
+[8.445753] (-) TimerEvent: {}
+[8.546009] (-) TimerEvent: {}
+[8.646286] (-) TimerEvent: {}
+[8.746667] (-) TimerEvent: {}
+[8.846914] (-) TimerEvent: {}
+[8.947198] (-) TimerEvent: {}
+[9.047553] (-) TimerEvent: {}
+[9.147803] (-) TimerEvent: {}
+[9.248090] (-) TimerEvent: {}
+[9.348513] (-) TimerEvent: {}
+[9.448774] (-) TimerEvent: {}
+[9.549076] (-) TimerEvent: {}
+[9.649401] (-) TimerEvent: {}
+[9.749709] (-) TimerEvent: {}
+[9.850023] (-) TimerEvent: {}
+[9.950378] (-) TimerEvent: {}
+[10.050658] (-) TimerEvent: {}
+[10.125254] (uwb) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable uwb_kf_node\x1b[0m\n'}
+[10.150859] (-) TimerEvent: {}
+[10.251651] (-) TimerEvent: {}
+[10.352813] (-) TimerEvent: {}
+[10.389607] (uwb) StdoutLine: {'line': b'[100%] Built target uwb_kf_node\n'}
+[10.398710] (uwb) CommandEnded: {'returncode': 0}
+[10.400919] (uwb) JobProgress: {'identifier': 'uwb', 'progress': 'install'}
+[10.410021] (uwb) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hwi/workspace/uwb/build/uwb'], 'cwd': '/home/hwi/workspace/uwb/build/uwb', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2565-4-hwi_TIME2205290', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_US:en', 'USER': 'hwi', 'LC_TIME': 'en_GB.UTF-8', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/hwi', 'OLDPWD': '/home/hwi/workspace', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'en_GB.UTF-8', 'MANAGERPID': '2244', 'SYSTEMD_EXEC_PID': '2565', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7899', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/hwi/workspace/uwb/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'hwi', 'JOURNAL_STREAM': '9:18734', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'hwi', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/hwi/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/hwi/.local/bin:/home/hwi/.local/bin', 'SESSION_MANAGER': 'local/hwi:@/tmp/.ICE-unix/2522,unix/hwi:/tmp/.ICE-unix/2522', 'INVOCATION_ID': '2f36242b8a5c45389253acb8d18040b8', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'en_GB.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'en_GB.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/hwi/workspace/uwb/install/uwb:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_GB.UTF-8', 'TERMINATOR_UUID': 'urn:uuid:39f25045-e3c5-4163-bd00-352e0207168c', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_GB.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'en_GB.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/hwi/workspace/uwb/build/uwb', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_GB.UTF-8', 'LC_PAPER': 'en_GB.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/hwi/workspace/uwb/install/uwb:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[10.416088] (uwb) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[10.416272] (uwb) StdoutLine: {'line': b'-- Installing: /home/hwi/workspace/uwb/install/uwb/lib/uwb/uwb_kf_node\n'}
+[10.416425] (uwb) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/hwi/workspace/uwb/install/uwb/lib/uwb/uwb_kf_node" to ""\n'}
+[10.416551] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/package_run_dependencies/uwb\n'}
+[10.416634] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/parent_prefix_path/uwb\n'}
+[10.416782] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/ament_prefix_path.sh\n'}
+[10.416864] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/ament_prefix_path.dsv\n'}
+[10.416940] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/path.sh\n'}
+[10.417014] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/path.dsv\n'}
+[10.417088] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.bash\n'}
+[10.417162] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.sh\n'}
+[10.417249] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.zsh\n'}
+[10.417324] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.dsv\n'}
+[10.417397] (uwb) StdoutLine: {'line': b'-- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/package.dsv\n'}
+[10.417471] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/packages/uwb\n'}
+[10.417678] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/cmake/uwbConfig.cmake\n'}
+[10.417831] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/cmake/uwbConfig-version.cmake\n'}
+[10.417911] (uwb) StdoutLine: {'line': b'-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/package.xml\n'}
+[10.418281] (uwb) CommandEnded: {'returncode': 0}
+[10.432070] (uwb) JobEnded: {'identifier': 'uwb', 'rc': 0}
+[10.432792] (-) EventReactorShutdown: {}

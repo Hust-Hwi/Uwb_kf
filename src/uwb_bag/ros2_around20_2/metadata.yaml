@@ -1,0 +1,54 @@
+rosbag2_bagfile_information:
+  compression_format: ''
+  compression_mode: ''
+  custom_data: null
+  duration:
+    nanoseconds: 46450242799
+  files:
+  - duration:
+      nanoseconds: 46450242799
+    message_count: 3612
+    path: ros2_around20_2.db3
+    starting_time:
+      nanoseconds_since_epoch: 1781662995757365348
+  message_count: 3612
+  relative_file_paths:
+  - ros2_around20_2.db3
+  ros_distro: rosbags
+  starting_time:
+    nanoseconds_since_epoch: 1781662995757365348
+  storage_identifier: sqlite3
+  topics_with_message_count:
+  - message_count: 865
+    topic_metadata:
+      name: /uwb/gated_pose
+      offered_qos_profiles: []
+      serialization_format: cdr
+      type: geometry_msgs/msg/PointStamped
+      type_description_hash: 
+        RIHS01_4c0296af86e01e562e9e0405d138a01537247580076c58ea38d7923ac1045897
+  - message_count: 865
+    topic_metadata:
+      name: /uwb/filtered_pose
+      offered_qos_profiles: []
+      serialization_format: cdr
+      type: geometry_msgs/msg/PointStamped
+      type_description_hash: 
+        RIHS01_4c0296af86e01e562e9e0405d138a01537247580076c58ea38d7923ac1045897
+  - message_count: 1840
+    topic_metadata:
+      name: /uwb/raw_pose
+      offered_qos_profiles: []
+      serialization_format: cdr
+      type: geometry_msgs/msg/PointStamped
+      type_description_hash: 
+        RIHS01_4c0296af86e01e562e9e0405d138a01537247580076c58ea38d7923ac1045897
+  - message_count: 42
+    topic_metadata:
+      name: /uwb/aggregated_pose
+      offered_qos_profiles: []
+      serialization_format: cdr
+      type: geometry_msgs/msg/PointStamped
+      type_description_hash: 
+        RIHS01_4c0296af86e01e562e9e0405d138a01537247580076c58ea38d7923ac1045897
+  version: 9

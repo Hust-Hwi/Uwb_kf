@@ -1,0 +1,35 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/uwb_kf_node.dir/src/uwb_kf_node.cpp.o[0m
+[01m[K/home/hwi/workspace/uwb/src/uwb_kf_node.cpp:[m[K In constructor ‘[01m[KUwbApiClient::[01;32m[KUwbApiClient[m[K(const std::string&, rclcpp::Publisher<geometry_msgs::msg::PoseStamped_<std::allocator<void> > >::SharedPtr, rclcpp::Node*)[m[K’:
+[01m[K/home/hwi/workspace/uwb/src/uwb_kf_node.cpp:259:10:[m[K [01;35m[Kwarning: [m[K‘[01m[KUwbApiClient::has_new_goal_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  259 |     bool [01;35m[Khas_new_goal_[m[K;
+      |          [01;35m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/hwi/workspace/uwb/src/uwb_kf_node.cpp:258:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool UwbApiClient::is_running_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  258 |     bool [01;35m[Kis_running_[m[K;
+      |          [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/hwi/workspace/uwb/src/uwb_kf_node.cpp:111:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+  111 |     [01;35m[KUwbApiClient[m[K(const std::string& base_url, rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr nav_pub, rclcpp::Node* node)
+      |     [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/hwi/workspace/uwb/src/uwb_kf_node.cpp:[m[K In member function ‘[01m[Kvoid UwbApiClient::[01;32m[KnetworkWorkerLoop[m[K()[m[K’:
+[01m[K/home/hwi/workspace/uwb/src/uwb_kf_node.cpp:241:28:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint[01;32m[K system[m[K(const char*)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-result-Wunused-result]8;;[m[K]
+  241 |                 [01;35m[Kstd::system(goto_cmd)[m[K;
+      |                 [01;35m[K~~~~~~~~~~~^~~~~~~~~~[m[K
+[100%] [32m[1mLinking CXX executable uwb_kf_node[0m
+[100%] Built target uwb_kf_node
+-- Install configuration: ""
+-- Installing: /home/hwi/workspace/uwb/install/uwb/lib/uwb/uwb_kf_node
+-- Set non-toolchain portion of runtime path of "/home/hwi/workspace/uwb/install/uwb/lib/uwb/uwb_kf_node" to ""
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/package_run_dependencies/uwb
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/parent_prefix_path/uwb
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/ament_prefix_path.sh
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/path.sh
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/environment/path.dsv
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.bash
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.sh
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.zsh
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/local_setup.dsv
+-- Installing: /home/hwi/workspace/uwb/install/uwb/share/uwb/package.dsv
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/ament_index/resource_index/packages/uwb
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/cmake/uwbConfig.cmake
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/cmake/uwbConfig-version.cmake
+-- Up-to-date: /home/hwi/workspace/uwb/install/uwb/share/uwb/package.xml
